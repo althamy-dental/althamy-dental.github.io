@@ -5,15 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>عبدالرحمن التهامي</title>
 <meta name="description" content="عبدالرحمن التهامي — طبيب أسنان. كل لينكات حساباتي في مكان واحد.">
-<meta name="theme-color" content="#0b0b0b">
+<meta name="theme-color" content="#000000">
 <meta name="color-scheme" content="dark">
 <link rel="icon" href="data:,">
 <style>
   :root{
-    --black:#0b0b0b;
-    --yellow:#ffd400;
-    --hair:rgba(255,212,0,.22);
-    --dim:rgba(255,212,0,.72);
+    --black:#000000;
+    --yellow:#ffc700;
+    --hair:rgba(255,199,0,.20);
+    --dim:rgba(255,199,0,.72);
   }
   *{box-sizing:border-box}
   html,body{margin:0;background:var(--black)}
@@ -23,28 +23,44 @@
     -webkit-font-smoothing:antialiased;
     -webkit-text-size-adjust:100%;
     min-height:100dvh;
+    padding:16px;
     display:flex;
     justify-content:center;
   }
-  main{width:100%;max-width:400px;padding:64px 20px 40px}
-  header{text-align:center;margin:0 0 28px}
-  h1{font-size:22px;font-weight:700;margin:0;line-height:1.3;letter-spacing:-.2px}
-  .sub{font-size:13px;color:var(--dim);margin:6px 0 0}
   .frame{
+    width:100%;
+    max-width:420px;
+    min-height:calc(100dvh - 32px);
     border:1.5px solid var(--yellow);
-    border-radius:18px;
-    overflow:hidden;
+    border-radius:20px;
+    padding:36px 20px 24px;
+    display:flex;
+    flex-direction:column;
   }
+  header{text-align:center}
+  h1{font-size:22px;font-weight:700;margin:0;line-height:1.3;letter-spacing:-.2px}
+  .pill{
+    display:inline-block;
+    margin:12px 0 0;
+    padding:5px 14px 6px;
+    border-radius:999px;
+    background:var(--yellow);
+    color:var(--black);
+    font-size:12.5px;
+    font-weight:600;
+    line-height:1.4;
+  }
+  .links{margin:26px 0 0}
   a.row{
     display:flex;align-items:center;gap:14px;
-    min-height:64px;padding:12px 16px;
+    min-height:62px;padding:12px 4px;
     color:inherit;text-decoration:none;
     transition:background .12s ease;
   }
   a.row + a.row{border-top:1px solid var(--hair)}
-  a.row:active{background:rgba(255,212,0,.09)}
-  @media (hover:hover){a.row:hover{background:rgba(255,212,0,.05)}}
-  a.row:focus-visible{outline:2px solid var(--yellow);outline-offset:-4px}
+  a.row:active{background:rgba(255,199,0,.08)}
+  @media (hover:hover){a.row:hover{background:rgba(255,199,0,.05)}}
+  a.row:focus-visible{outline:2px solid var(--yellow);outline-offset:2px;border-radius:10px}
   .icon{flex:0 0 22px;width:22px;height:22px;display:flex;align-items:center;justify-content:center}
   .icon svg{width:22px;height:22px;display:block}
   .label{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
@@ -56,18 +72,27 @@
   }
   .chev{flex:0 0 16px;display:flex;color:var(--dim)}
   .chev svg{width:16px;height:16px;display:block}
+  footer{margin-top:auto;padding-top:28px;text-align:center}
+  .logo{width:88px;height:88px;display:block;margin:0 auto}
+  .brand{
+    margin:10px 0 0;
+    font-size:10px;font-weight:600;
+    letter-spacing:.28em;
+    text-indent:.28em;
+    color:var(--dim);
+  }
 </style>
 </head>
 <body>
-<main>
+<main class="frame">
   <header>
     <h1>عبدالرحمن التهامي</h1>
-    <p class="sub">طبيب أسنان</p>
+    <p class="pill">طبيب أسنان</p>
   </header>
 
-  <div class="frame">
+  <nav class="links">
     <!--
-      لإضافة لينك جديد: انسخ بلوك <a> كامل وحطه جوه .frame.
+      لإضافة لينك جديد: انسخ بلوك <a> كامل وحطه جوه .links.
       الأيقونة اختيارية: امسح <span class="icon">...</span> لو مش عايزها.
     -->
     <a class="row" href="https://www.facebook.com/share/1EnqiaLj9t/" target="_blank" rel="noopener">
@@ -114,7 +139,12 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 6 8.5 12l6 6"/></svg>
       </span>
     </a>
-  </div>
+  </nav>
+
+  <footer>
+    <img class="logo" src="data:image/png;base64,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" alt="TC Community" width="88" height="88">
+    <p class="brand">TC COMMUNITY</p>
+  </footer>
 </main>
 </body>
 </html>
